@@ -1,0 +1,39 @@
+
+### 3. Root `.gitignore`
+
+```gitignore
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local databases, vector stores & runtime logs
+*.db
+*.sqlite
+*.sqlite3
+task-4-rag-assistant/vector_db/
+task-4-rag-assistant/logs/retrieval_logs.json
+*.log
+
+# Model caches & OS/editor noise
+.cache/
+hf_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

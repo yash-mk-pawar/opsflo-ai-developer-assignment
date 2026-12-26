@@ -1,0 +1,5 @@
+# Shared / Task 1: intelligent-maintenance-agent
+-r intelligent-maintenance-agent/requirements.txt
+
+# Task 4: maintenance-rag-assistant
+-r maintenance-rag-assistant/requirements.txt
