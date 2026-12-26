@@ -1,0 +1,8 @@
+.env
+__pycache__/
+venv/
+vector_db/
+logs/retrieval_logs.json
+.vscode/
+
+

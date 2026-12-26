@@ -1,0 +1,9 @@
+Machine: Industrial Conveyor & Sensor Systems
+Document Type: Equipment Troubleshooting Guide
+
+Common Faults and Checks:
+- Conveyor belt vibrating: Check for uneven belt tracking, damaged idler rollers, loose anchor bolts, or material buildup.
+- Belt slipping on drive pulley: Verify belt tension, inspect pulley lagging for wear, and check for oil or moisture contamination.
+- Motor overheating or damaged wiring: De-energize immediately, inspect terminal lugs for looseness, and check for phase imbalance or blocked cooling fins.
+- Temperature sensor not responding: Inspect cable continuity, connector seating, and RTD/thermocouple wiring polarity before replacing the probe.
+- Abnormal grinding noise: Stop the line, check bearing play, and inspect gearbox oil level and debris.

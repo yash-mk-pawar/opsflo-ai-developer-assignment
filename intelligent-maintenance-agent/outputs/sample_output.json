@@ -1,0 +1,57 @@
+[
+  {
+    "id": 2,
+    "stored_new": false,
+    "complaint": "Motor wiring is damaged",
+    "category": "Electrical",
+    "expected_category": "Electrical",
+    "priority": "High",
+    "expected_priority": "High",
+    "timestamp": "2026-12-26T14:22:30.081397+00:00",
+    "passed": true
+  },
+  {
+    "id": 3,
+    "stored_new": false,
+    "complaint": "Conveyor belt is making noise",
+    "category": "Mechanical",
+    "expected_category": "Mechanical",
+    "priority": "Medium",
+    "expected_priority": "Medium",
+    "timestamp": "2026-12-26T14:22:30.922265+00:00",
+    "passed": true
+  },
+  {
+    "id": 4,
+    "stored_new": false,
+    "complaint": "Temperature sensor is not responding",
+    "category": "Sensor",
+    "expected_category": "Sensor",
+    "priority": "Medium",
+    "expected_priority": "Medium",
+    "timestamp": "2026-12-26T14:22:32.016676+00:00",
+    "passed": true
+  },
+  {
+    "id": 5,
+    "stored_new": false,
+    "complaint": "Machine has stopped due to overheating",
+    "category": "Unknown",
+    "expected_category": "Any (documented)",
+    "priority": "High",
+    "expected_priority": "High",
+    "timestamp": "2026-12-26T14:22:32.936317+00:00",
+    "passed": true
+  },
+  {
+    "id": 6,
+    "stored_new": false,
+    "complaint": "Something is wrong with the machine",
+    "category": "Unknown",
+    "expected_category": "Any (documented)",
+    "priority": "Low",
+    "expected_priority": "Any (documented)",
+    "timestamp": "2026-12-26T14:22:33.527798+00:00",
+    "passed": true
+  }
+]

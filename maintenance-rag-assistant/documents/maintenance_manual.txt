@@ -1,0 +1,9 @@
+Machine: Industrial Conveyor Belt
+Document Type: Preventive Maintenance Manual
+
+Maintenance Instructions:
+1. Inspect belt tension regularly and adjust take-up pulleys within factory spec.
+2. Check for unusual vibration along frames, idlers, and drive mounts.
+3. Inspect roller alignment and clean buildup off return idlers.
+4. Lubricate moving components and bearings as required by the service log.
+5. Stop equipment before performing repairs or clearing jammed material.

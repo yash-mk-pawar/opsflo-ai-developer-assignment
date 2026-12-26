@@ -1,0 +1,9 @@
+Machine: Industrial Machinery (General & Motor Drives)
+Document Type: Safety Instructions & Lockout/Tagout
+
+Safety Rules:
+1. Execute Lockout/Tagout (LOTO) at the main disconnect and verify zero energy before maintenance.
+2. Wear cut-resistant gloves, safety glasses, steel-toe boots, and hearing protection near active lines.
+3. Never bypass emergency stop cords, light curtains, or interlocked guards.
+4. Allow motors, gearboxes, and hydraulic lines to cool before touching housings.
+5. Keep loose clothing, hair, and tools clear of rotating shafts, belts, and sprockets.
